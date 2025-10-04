@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    text-align: center;
+}
+
+.d1{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.d2{
+
+    width: 22%;
+    height: 60%;
+    background-image: url(image.png);
+    background-size: cover;
+}
+
+h1{
+    text-align: center;
+}
+
+h4{
+    text-align: left;
+}
+
+.p2{
+text-align: justify;
+}
+
+button{
+    padding: 6px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background:orange;
+   
+    /* align-self: center; */
+}
+
+.p3{
+    text-align: center;
+    text-decoration: underline;
+    font-size: small;
+}
